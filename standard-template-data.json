@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.47.0",
-    "generatedAt": "2026-12-01T07:05:16.320689103Z",
+    "version": "1.48.0",
+    "generatedAt": "2026-12-01T07:06:21.917073490Z",
     "templateType": "trip_f",
     "propertyId": "01a1a5ae-dde6-7844-ae25-2d04d46bd39e",
     "homepageId": "01a1f1c9-57ce-784b-abb2-1cdc7226ffea"
@@ -1098,8 +1098,8 @@
                 "title": "Boeun Supullim Private Pension",
                 "images": [
                   {
-                    "id": "01a1f1f6-28ae-7add-add9-547c30a0563f",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_essence/1795060803254-4ygmtttg9r.jpg",
+                    "id": "01a2306d-03df-732c-9992-0152c9bf64c2",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_essence/1796108780160-kvkqydpz0z.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
