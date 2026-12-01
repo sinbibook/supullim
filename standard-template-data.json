@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.51.0",
-    "generatedAt": "2026-12-01T07:10:43.588433074Z",
+    "version": "1.52.0",
+    "generatedAt": "2026-12-01T07:12:04.404019236Z",
     "templateType": "trip_f",
     "propertyId": "01a1a5ae-dde6-7844-ae25-2d04d46bd39e",
     "homepageId": "01a1f1c9-57ce-784b-abb2-1cdc7226ffea"
@@ -1114,17 +1114,25 @@
                 "title": "",
                 "images": [
                   {
-                    "id": "01a1f1f6-2931-772f-afc8-61e8a173095a",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_gallery/1795060803283-kvk03yzgif.jpg",
+                    "id": "01a23072-3995-7dda-a3ed-a855b8f243ce",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_gallery/1796109121654-o2zod3ak3x.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
                   },
                   {
+                    "id": "01a1f1f6-2931-772f-afc8-61e8a173095a",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_gallery/1795060803283-kvk03yzgif.jpg",
+                    "sortOrder": 1,
+                    "description": "",
+                    "isSelected": false,
+                    "blockId": null
+                  },
+                  {
                     "id": "01a1f1f6-287e-7021-bff9-976763a90484",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_gallery/1795060803294-0ncso9wqbf.jpg",
-                    "sortOrder": 1,
+                    "sortOrder": 2,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1132,7 +1140,7 @@
                   {
                     "id": "01a1f1f6-28a6-7155-bf9c-794d7c3c45fe",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_gallery/1795060803309-xnbjec345c.jpg",
-                    "sortOrder": 2,
+                    "sortOrder": 3,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
