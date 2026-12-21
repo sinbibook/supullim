@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.63.0",
-    "generatedAt": "2026-12-07T01:54:25.595194675Z",
+    "version": "1.64.0",
+    "generatedAt": "2026-12-21T08:57:45.096982078Z",
     "templateType": "trip_f",
     "propertyId": "01a1a5ae-dde6-7844-ae25-2d04d46bd39e",
     "homepageId": "01a1f1c9-57ce-784b-abb2-1cdc7226ffea"
@@ -1051,9 +1051,17 @@
                     "blockId": null
                   },
                   {
+                    "id": "01a297d2-2c37-783e-aa2f-807a68e05907",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_hero/1797843462699-1v2yzxa308.jpg",
+                    "sortOrder": 12,
+                    "description": "",
+                    "isSelected": true,
+                    "blockId": null
+                  },
+                  {
                     "id": "01a2306c-02cb-7494-9556-e8b3bc51f543",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_hero/1796108714374-uotltoi8jk.jpg",
-                    "sortOrder": 12,
+                    "sortOrder": 13,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1061,7 +1069,7 @@
                   {
                     "id": "01a2306c-0353-7601-b9b6-8a33339e17c2",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_hero/1796108714395-g0c2q35urx.jpg",
-                    "sortOrder": 13,
+                    "sortOrder": 14,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
@@ -1069,7 +1077,7 @@
                   {
                     "id": "01a1f1ca-cf1e-7fb1-ae1d-aae1a2a51dc9",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a1f1c9-57ce-784b-abb2-1cdc7226ffea/index_hero/1795057961948-sryrugop9v.jpg",
-                    "sortOrder": 14,
+                    "sortOrder": 15,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
